@@ -1,0 +1,6 @@
+{
+  "name": "Hyperframes Video Engine",
+  "description": "Automated short-form vertical video engine integrating Hyperframes keyframe composition, Edge-TTS neural voiceover prosody, Whisper word-level forced alignment, and hardware FFmpeg rendering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
